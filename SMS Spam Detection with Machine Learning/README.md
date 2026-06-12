@@ -25,16 +25,27 @@ The approach to achieving the project objective includes:
 
 ## Key Findings
 
-- Summarize the insights gained during the project, such as the effectiveness of different preprocessing techniques or the performance of various classifiers.
-- Highlight the model's accuracy and its ability to generalize to unseen data, discussing any potential improvements or optimizations.
+- Text preprocessing (lowercasing, tokenization, stop-word removal) significantly improves classification accuracy.
+- Naive Bayes classifiers perform exceptionally well on spam detection tasks due to their probabilistic nature.
+- TF-IDF vectorization captures meaningful textual features better than raw count vectors for this dataset.
 
 ## Running the Project
 
 To run the "SMS Spam Detection with Machine Learning" project:
 
 1. Clone the repository:
-2. Navigate to the project's directory.
+   ```bash
+   git clone https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship.git
+   cd Oasis-Infobyte-Data-Science-Internship
+   ```
+2. Navigate to the project's directory:
+   ```bash
+   cd "SMS Spam Detection with Machine Learning"
+   ```
 3. Open the Jupyter Notebook:
+   ```bash
+   jupyter notebook "SMS Spam Detection with Machine Learning.ipynb"
+   ```
 4. Execute the notebook cells to replicate the analysis and observe the model's performance.
 
 ## License

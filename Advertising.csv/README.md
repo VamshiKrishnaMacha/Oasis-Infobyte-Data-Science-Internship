@@ -35,8 +35,15 @@ This project is part of the broader Oasis-Infobyte Data Science Internship repos
 To replicate the project's findings:
 
 1. Clone the repository:
-2. Navigate to the "Sales Prediction Using Python" project directory.
+   ```bash
+   git clone https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship.git
+   cd Oasis-Infobyte-Data-Science-Internship
+   ```
+2. Navigate to the "Advertising.csv" project directory.
 3. Launch Jupyter Notebook:
+   ```bash
+   jupyter notebook "Sales prediction using Python.ipynb"
+   ```
 4. Execute the notebook cells sequentially to perform the analysis and model building.
 
 This project stands as a testament to the practical applications of data science and machine learning in the realm of marketing analytics, offering insights into how advertising budgets can be optimized for maximum sales impact.

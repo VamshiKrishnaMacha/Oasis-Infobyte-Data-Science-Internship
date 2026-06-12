@@ -35,6 +35,10 @@ Throughout my internship, I've worked on several projects, each focused on diffe
 
 To get started with these projects, you'll need to clone the repository and install the necessary dependencies.
 
+```bash
+git clone https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship.git
+cd Oasis-Infobyte-Data-Science-Internship
+```
 
 Each project folder contains all necessary resources, including datasets (in CSV format) and Jupyter Notebooks (.ipynb files) with complete code for analysis. Please refer to individual project folders for specific installation instructions and requirements.
 
@@ -42,6 +46,10 @@ Each project folder contains all necessary resources, including datasets (in CSV
 
 Each project is contained within its own directory, complete with Jupyter Notebooks (.ipynb files) that can be viewed and run using Jupyter Lab or Jupyter Notebook. To launch Jupyter:
 
+```bash
+cd "IRIS FLOWER CLASSIFICATION"
+jupyter notebook "Iris Flower Classification.ipynb"
+```
 
 Navigate to the project directory of your choice and open the notebook file to explore the project.
 

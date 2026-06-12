@@ -24,17 +24,27 @@ The project methodology involves the following steps:
 
 ## Key Findings
 
-- Summarize the key insights and trends discovered during the analysis.
-- Discuss any notable correlations between socio-economic variables and unemployment rates.
-- Highlight significant findings that may have implications for policy or further research.
+- Unemployment rates exhibit clear seasonal and regional patterns.
+- Educational attainment and labor force participation are strongly correlated with unemployment trends.
+- Time-series visualizations reveal cyclical economic downturns and recovery phases.
 
 ## Running the Project
 
 To explore the "Unemployment Analysis Using Python" project:
 
 1. Clone the repository:
-2. Navigate to the project directory.
+   ```bash
+   git clone https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship.git
+   cd Oasis-Infobyte-Data-Science-Internship
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd "Unemployment analysis using Python"
+   ```
 3. Open the Jupyter Notebook:
+   ```bash
+   jupyter notebook "Unemployment analysis using Python.ipynb"
+   ```
 4. Run the notebook cells sequentially to replicate the analysis and visualize the findings.
 
 ## License

@@ -25,16 +25,27 @@ The project follows these steps to achieve the objective:
 
 ## Key Findings
 
-- Include a summary of key insights discovered during the EDA and model development process. For example, the impact of vehicle age and mileage on its price.
-- Discuss the performance of the final model, including metrics such as RMSE (Root Mean Square Error) or R-squared values.
+- Vehicle age and mileage are the strongest predictors of used car price.
+- Regression models effectively capture the relationship between car features and market price.
+- Feature engineering (e.g., binning age groups) improves prediction performance.
 
 ## Running the Project
 
 To explore the "Car Price Prediction (Used Cars)" project:
 
 1. Clone the repository:
-2. Navigate to the project directory.
+   ```bash
+   git clone https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship.git
+   cd Oasis-Infobyte-Data-Science-Internship
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd "Car price prediction(used cars)"
+   ```
 3. Launch the Jupyter Notebook:
+   ```bash
+   jupyter notebook "Car price prediction(used cars).ipynb"
+   ```
 4. Run the cells sequentially to understand the process and results.
 
 ## License
