@@ -1,3 +1,40 @@
+<p align="center"><img src="docs/portfolio-banner.svg" alt="Data Science Internship — project workflow" width="100%"></p>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0f3452?style=for-the-badge">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-0f3452?style=for-the-badge">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit-learn-0f3452?style=for-the-badge">
+</p>
+<p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
+
+## Project navigation
+
+Regression · Classification · NLP · Exploratory analytics.
+
+Five project directories are available. Open a notebook to inspect its actual data, code and outputs.
+
+[Advertising.csv](Advertising.csv/) · [Car price prediction(used cars)](Car%20price%20prediction%28used%20cars%29/) · [IRIS FLOWER CLASSIFICATION](IRIS%20FLOWER%20CLASSIFICATION/) · [SMS Spam Detection with Machine Learning](SMS%20Spam%20Detection%20with%20Machine%20Learning/) · [Unemployment analysis using Python](Unemployment%20analysis%20using%20Python/) · [LICENSE](LICENSE)
+
+```mermaid
+flowchart LR
+ A["Explore data"] --> B["Train or analyze"] --> C["Communicate insights"]
+```
+
+<details open><summary><b>Repository map — selected files</b></summary>
+
+```text
+├── Advertising.csv/
+├── Car price prediction(used cars)/
+├── IRIS FLOWER CLASSIFICATION/
+├── SMS Spam Detection with Machine Learning/
+├── Unemployment analysis using Python/
+└── LICENSE
+```
+</details>
+
+**Keywords:** Python · Jupyter · scikit-learn · Explore data · Train or analyze · Communicate insights
+
+## Project documentation
+
 # Oasis Infobyte Data Science Internship
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -145,3 +182,4 @@ jupyter notebook "Sales prediction using Python.ipynb"
 ## License
 
 This portfolio is licensed under the [MIT License](LICENSE).
+
