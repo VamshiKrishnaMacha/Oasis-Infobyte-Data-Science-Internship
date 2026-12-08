@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="Five questions. Five data science workflows. — conceptual three-stage walkthrough"></p>
+
+### The problem
+
+Business and social datasets vary in feature types, targets and relevant evaluation methods. Each question requires a suitable analytical approach.
+
+### The solution
+
+The portfolio organizes five independent notebook projects: advertising sales prediction, used-car price prediction, Iris classification, SMS spam detection and unemployment analysis.
+
+### Understand the implementation
+
+| Component | Technical explanation |
+|---|---|
+| **Regression** | Advertising sales and car price estimation. |
+| **Classification** | Iris species and SMS spam categories. |
+| **Exploration** | Unemployment patterns and trends. |
+| **Evaluation** | Review each notebook individually; no consolidated benchmark or production deployment is claimed. |
+
+<p align="center"><a href="#project-showcase"><img alt="Project showcase" src="https://img.shields.io/badge/Project%20showcase-0f766e?style=for-the-badge"></a> <a href="#repository-structure"><img alt="Repository structure" src="https://img.shields.io/badge/Repository%20structure-315ca8?style=for-the-badge"></a></p>
+
+*All visual examples are conceptual; see individual notebooks for the original analysis.*
+
+---
+
 ## Engineering case study
 
 <p align="center"><img src="docs/capability-map.svg" alt="Applied Data Science Project Atlas capability map" width="100%"></p>
