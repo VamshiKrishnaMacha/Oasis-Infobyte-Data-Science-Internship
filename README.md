@@ -6,6 +6,31 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#project-documentation"><img alt="Documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Oasis-Infobyte-Data-Science-Internship/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## Engineering case study
+
+<p align="center"><img src="docs/capability-map.svg" alt="Applied Data Science Project Atlas capability map" width="100%"></p>
+
+Five project directories demonstrate a progression across numerical prediction, categorical prediction, text analytics and descriptive analysis. Treat them as distinct experiments, not a single deployed machine learning platform.
+
+### Implementation evidence
+
+| Competency | Repository evidence |
+|---|---|
+| **Regression** | Advertising and used-car notebooks explore continuous-target prediction. |
+| **Classification** | Iris flower species and SMS spam categories represent different feature modalities. |
+| **NLP** | SMS classification is a practical text processing and supervised learning exercise. |
+| **Analytics** | Unemployment analysis provides a descriptive time-series exploration exercise. |
+
+### Validation and engineering roadmap
+
+Existing notebooks and their dependencies should be validated individually. Metrics and algorithm choices in legacy project documentation have not been independently re-executed. Recommended engineering extensions: leakage-safe preprocessing, reproducible environment locks, model cards, error analysis and experiment logs.
+
+### Technical competencies and search keywords
+
+Applied Data Science, Predictive Modelling, Regression, Classification, Natural Language Processing, Text Classification, Exploratory Data Analysis, Time-Series Analytics, Feature Engineering, Python, Jupyter, pandas, NumPy, scikit-learn, Model Validation, Reproducibility.
+
+---
+
 ## Project navigation
 
 Regression · Classification · NLP · Exploratory analytics.
